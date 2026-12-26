@@ -1,0 +1,40 @@
+
+.ti{margin:0 0 6px}
+.ti .tilead{color:var(--mut);margin:0 2px 8px;font-size:12px;max-width:1100px}
+.ti .tigrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.ti .titm{border:1px solid var(--edge);border-left:4px solid #6b7686;background:var(--panel);border-radius:6px;padding:8px 10px}
+.ti .titm.ti-g{border-left-color:var(--good)}.ti .titm.ti-r{border-left-color:var(--bad)}.ti .titm.ti-x{border-left-color:#566072;border-left-style:dashed}
+.ti .titm .titl{color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.07em}
+.ti .titm b.titv{display:block;font-size:19px;color:var(--hi);margin:2px 0;font-variant-numeric:tabular-nums}
+.ti .titm.ti-g b.titv{color:var(--good)}.ti .titm.ti-r b.titv{color:var(--bad)}
+.ti .titm p{margin:0;color:var(--mut);font-size:11.5px}
+.ti .titm table{width:100%;border-collapse:collapse;margin-top:6px;font-size:11px}.ti .titm th{color:var(--mut);font-weight:500;text-align:right;padding:2px 3px;border-bottom:1px solid var(--edge);font-size:11px}
+.ti .titm td{text-align:right;padding:2px 3px;border-bottom:1px solid var(--w1)}.ti .titm th:first-child,.ti .titm td:first-child{text-align:left}
+.ti .titm.tiwide{grid-column:span 2}
+.ti .tiread{border:1px solid var(--edge);background:var(--panel);border-radius:6px;padding:10px 12px;margin:8px 0}
+.ti .tiread h3{margin-bottom:6px}
+.ti .tiread .tiph{display:inline-block;margin:3px 6px 3px 0;padding:3px 9px;border-radius:12px;border:1px solid #566072;color:var(--ink2);font-size:12px}
+.ti .tiread .tiph b{margin-left:5px;color:var(--hi)}
+.ti .tiread .tiph.ti-g{border-color:rgba(63,210,138,.6);background:rgba(63,210,138,.1)}.ti .tiread .tiph.ti-r{border-color:rgba(255,92,108,.6);background:rgba(255,92,108,.1)}
+.ti .tiread .tiph.ti-n{border-color:#566072}
+.ti .nodata{margin-top:6px;color:var(--mut);font-size:11.5px}.ti .nodata span{display:inline-block;border:1px dashed var(--dk);border-radius:12px;padding:2px 9px;margin:2px 5px 2px 0}
+.ti .ticoach{border:1px solid rgba(200,170,110,.45);background:linear-gradient(180deg,rgba(200,170,110,.08),var(--panel) 60%);border-radius:6px;padding:12px 14px;margin-top:10px}
+.ti .ticoach .tiwhy{color:var(--ink);margin:0 0 10px;font-size:12.5px}.ti .ticoach .tiwhy b{color:var(--accent)}
+.ti .ticgrid{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;align-items:start}
+.ti .tisl{display:grid;grid-template-columns:1fr 52px;gap:2px 8px;margin:0 0 9px;align-items:center}
+.ti .tisl label{color:var(--ink);font-weight:600}.ti .tisl small{grid-column:1/3;color:var(--mut);font-size:11px;margin-top:-1px}
+.ti .tisl output{text-align:right;color:var(--accent);font-variant-numeric:tabular-nums;font-weight:600}.ti .tisl output.un{color:var(--mut);font-weight:400}
+.ti .tisl .tirg{grid-column:1/2;display:flex;align-items:center;gap:8px}
+.ti input[type=range]{width:100%;accent-color:#c8aa6e}
+.ti .tisl button.ticlr{background:none;border:0;color:var(--mut);cursor:pointer;font-size:11px;padding:0 2px}
+.ti textarea,.ti input[type=text],.ti input[type=date]{width:100%;background:var(--w1);color:var(--ink);border:1px solid var(--edge);border-radius:4px;padding:6px 8px;font:12.5px/1.4 "Segoe UI",sans-serif}
+.ti textarea{min-height:78px;resize:vertical}
+.ti .timrow{display:grid;grid-template-columns:132px 1fr auto;gap:6px;margin:6px 0}
+.ti ul.timom{list-style:none;margin:6px 0 0;padding:0;max-height:210px;overflow:auto}.ti ul.timom li{display:grid;grid-template-columns:86px 1fr 20px;gap:6px;padding:4px 0;border-bottom:1px solid var(--w1)}
+.ti ul.timom li time{color:var(--accent);font-variant-numeric:tabular-nums}.ti ul.timom li button{background:none;border:0;color:var(--mut);cursor:pointer}
+.ti .titb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px}
+.ti .titb .btn{padding:5px 11px;font-size:12px}.ti .titb .btn.ghost{background:var(--w2);color:var(--ink);border:1px solid var(--edge)}
+.ti .tisaved{color:var(--mut);font-size:11px;margin-left:auto}
+.ti svg.tiradar{width:100%;max-width:360px;display:block;margin:0 auto}
+.ti .ticl{color:var(--mut);font-size:11px;margin:10px 0 3px;text-transform:uppercase;letter-spacing:.06em}
+@media(max-width:1180px){.ti .ticgrid{grid-template-columns:1fr}.ti .titm.tiwide{grid-column:auto}}
